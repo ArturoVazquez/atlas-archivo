@@ -1,0 +1,16 @@
+# Copia archivada del Catastro Minero del Ministerio para la Transición Ecológica
+# y el Reto Demográfico (MITECO). Filas de dos derechos mineros que cita el Atlas
+# Estratégico de España en minerales-proyectos: la concesión «SOL I (EL MOTO)»,
+# nº 12896, de Ciudad Real, y la concesión «SAN RAFAEL», nº 2946, de A Coruña.
+# Sostiene que el derecho existe, de quién es y en qué situación está. La
+# coordenada que publica el atlas no sale de aquí.
+#
+# fecha de captura: 2027-01-01
+# servicio: https://geoportal.minetur.gob.es/CatastroMinero/api/reportDerechosMineros
+#           ?idCCAA=&idProv=<prov>&idMuni=&geometria&extension=CSV
+# CRS: las coordenadas van en ETRS89.
+# licencia: condiciones de reutilización de la Ley 37/2007.
+Nombre/Empresa/Organismo/Sit. General/Tipo/Frac/Nº Registro/Sustancia principal/Sustancia secundaria/Superf./Uds./Sec./Solicitud/"Otorgamiento/ Autorizacion"/Caducidad/Fin Vigencia/Coordenadas
+SOL I (EL MOTO)/MINING HILL'S, S.L./CIUDAD REAL/Otorgado/Concesión de Explotación  Derivada/10/12896/Wolframio//49.0/C/C/"22/10/2012"/"03/08/2015"///(4º 25' 4.73'' W, 38º 47' 35.58'' N)(4º 28' 4.73'' W, 38º 47' 35.58'' N)(4º 28' 4.73'' W, 38º 48' 35.58'' N)(4º 27' 24.73'' W, 38º 48' 35.58'' N)(4º 27' 24.73'' W, 38º 49' 15.58'' N)(4º 27' 44.73'' W, 38º 49' 15.58'' N)(4º 27' 44.73'' W, 38º 49' 35.58'' N)(4º 25' 4.73'' W, 38º 49' 35.58'' N)(4º 25' 4.73'' W, 38º 47' 35.58'' N)
+SAN RAFAEL/EXPLOTACIONES GALLEGAS, S.L.                      /LA CORUÑA/Otorgado/Concesión Directa de Explotación/00/ 2946/Aridos, Cobre, Pirita//1827.0/H/C/"26/07/1946"/"10/06/1958"///(8º 18' 47.15'' W, 42º 52' 57.89'' N)(8º 18' 47.12'' W, 42º 53' 40.02'' N)(8º 21' 30.17'' W, 42º 53' 40.04'' N)(8º 21' 30.17'' W, 42º 52' 35.21'' N)(8º 20' 46.11'' W, 42º 52' 35.21'' N)(8º 20' 46.12'' W, 42º 52' 2.82'' N)(8º 21' 8.14'' W, 42º 52' 2.81'' N)(8º 21' 8.14'' W, 42º 50' 9.40'' N)(8º 21' 47.76'' W, 42º 50' 9.41'' N)(8º 21' 47.76'' W, 42º 49' 30.52'' N)(8º 21' 34.55'' W, 42º 49' 30.52'' N)(8º 21' 34.55'' 
+SAN RAFAEL/EXPLOTACIONES GALLEGAS, S.L.                      /LA CORUÑA/"Trámite/otorgamiento"/Concesión Directa de Explotación/02/ 2946/Aridos, Cobre, Pirita//1827.0/H/C/"26/07/1946"/"10/06/1958"///(8º 18' 47.15'' W, 42º 52' 57.89'' N)(8º 18' 47.12'' W, 42º 53' 40.02'' N)(8º 21' 30.17'' W, 42º 53' 40.04'' N)(8º 21' 30.17'' W, 42º 52' 35.21'' N)(8º 20' 46.11'' W, 42º 52' 35.21'' N)(8º 20' 46.12'' W, 42º 52' 2.82'' N)(8º 21' 8.14'' W, 42º 52' 2.81'' N)(8º 21' 8.14'' W, 42º 50' 9.40'' N)(8º 21' 47.76'' W, 42º 50' 9.41'' N)(8º 21' 47.76'' W, 42º 49' 30.52'' N)(8º 21' 34.55'' W, 42º 49' 30.52'' N)(8º 21' 34.55'' 

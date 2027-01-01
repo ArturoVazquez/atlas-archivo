@@ -1,0 +1,33 @@
+{
+ "_": "Consulta puntual a CartoCiudad (IGN/CNIG) del 2027-01-01 para situar el centro de datos de Solaria en Puertollano por la dirección que da su expediente.",
+ "consultas": [
+  {
+   "q": "Alemania 6, Puertollano",
+   "url": "https://www.cartociudad.es/geocoder/api/geocoder/candidatesJsonp?q=Alemania+6%2C+Puertollano&limit=8",
+   "respuesta": {
+    "id": "08.13.G13_130710241502",
+    "province": "Ciudad Real",
+    "provinceCode": "13",
+    "comunidadAutonoma": "Castilla-La Mancha",
+    "comunidadAutonomaCode": "08",
+    "muni": "Puertollano",
+    "muniCode": "13071",
+    "type": "portal",
+    "address": "CALLE ALEMANIA 6, Polígono Industrial La Nava (Puertollano)",
+    "postalCode": "13500",
+    "poblacion": "Polígono Industrial La Nava",
+    "geom": null,
+    "tip_via": "CALLE",
+    "lat": 38.67620059599517,
+    "lng": -4.150473512459878,
+    "portalNumber": 6,
+    "noNumber": false,
+    "stateMsg": "",
+    "extension": null,
+    "state": 0,
+    "refCatastral": "0017501VH0801N",
+    "countryCode": "011"
+   }
+  }
+ ]
+}

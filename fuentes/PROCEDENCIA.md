@@ -545,17 +545,20 @@ el hueco:
 
 ## minerales-proyectos
 
-**De dónde** · **Comisión Europea** — Decisión (UE) 2025/840, la lista de
-proyectos estratégicos del Reglamento de Materias Primas Críticas · **IGME**,
-Panorama Minero · **MITECO**, Catastro Minero · **IGN**, Nomenclátor.
-**Licencia** · Decisión 2011/833/UE (CE) · Ley 37/2007 (MITECO, IGME) · IGN,
-ver arriba.
-**Qué hay que saber** · Los 7 proyectos estratégicos de la UE más 3 producciones
-singulares y 1 en disputa. **El nombre del proyecto y el que lleva en el
-documento no coinciden** en cinco de los siete: «La Parrilla» figura como *P6
+**De dónde** · **Comisión Europea** — Decisiones (UE) 2025/840 y 2026/2349, las
+dos listas de proyectos estratégicos del Reglamento de Materias Primas Críticas, y
+la ficha que publica de uno de ellos · **IGME**, Panorama Minero · **MITECO**,
+Catastro Minero · **Diario Oficial de Castilla-La Mancha**, **Diario Oficial de
+Galicia** y **BOE**, los actos de cada expediente · **IGN**, Nomenclátor.
+**Licencia** · Decisión 2011/833/UE (CE) · Ley 37/2007 (MITECO, IGME y los
+boletines) · IGN, ver arriba. La ficha de la Comisión es CC BY 4.0.
+**Qué hay que saber** · Los 9 proyectos estratégicos de la UE, siete de la primera
+lista y dos de la segunda, más 3 producciones singulares y 1 en disputa. **El nombre
+del proyecto y el que lleva en el documento no coinciden** en cinco de los siete
+primeros: «La Parrilla» figura como *P6
 Metals*. Por eso existe `nombre_oficial` — sin él, contrastar la ficha contra el
 DOUE es imposible.
-**Huecos** · 7 citas: inversión, empleo, capacidad, calendario y porcentajes de
+**Huecos** · 8 citas. Inversión, empleo, capacidad, calendario y porcentajes de
 demanda europea circulan como anuncio corporativo y **no se elevan a dato**.
 ~~Uno es más serio: el municipio de un registro dice «Gerena» y nunca tuvo
 fuente; dos primarias apuntan a otros términos.~~ **Resuelto el 2026-08-09**:
@@ -565,9 +568,22 @@ expediente de Matamulas dejó de ser un hueco entero: la **DIA negativa** y la
 **denegación de las tres concesiones** están archivadas del DOCM (2017/13014 y
 2017/14349); solo el tramo judicial —sentencia del TSJ y casación— sigue
 pendiente, y el CENDOJ rechaza la consulta programática (403): hay que sacarlo
-a mano.
-**Archivado** · 8 ficheros · **El resto** · CHANGELOG `datos-v2026.08` y `.34`
-· §10
+a mano. La revisión del 1 de enero de 2027 añadió dos. **El sentido de la
+declaración de impacto de Touro**: el anuncio la hace pública sin resumirla y el
+buscador de la Xunta no respondía. Y **el emplazamiento de la refinería de
+wolframio**, que la Comisión sitúa en la provincia de Ciudad Real y solo la
+promotora en Puertollano. **El Diario Oficial de la Unión Europea, el de Galicia y el
+Boletín Oficial de la Junta de Andalucía no tienen vigilancia automática**: la
+segunda lista europea y los actos de Touro y de Doade se encontraron en la revisión
+de la capa, y el boletín andaluz no se ha revisado.
+**Lo que se archiva recortado** · Del acuerdo que somete a información pública el
+proyecto de Touro se guardan las tres primeras páginas, sin los anexos, que nombran
+a las personas con fincas afectadas. De la nota de Abenójar Tungsten, los párrafos
+citados. Del Registro Mercantil, los dos anuncios de la sociedad, sin los nombres de
+sus administradores. La ficha de la Comisión se descargó de una copia pública,
+porque la Oficina de Publicaciones rechaza la descarga automática.
+**Archivado** · 24 ficheros · **El resto** · CHANGELOG `datos-v2026.08`, `.34` y
+`datos-v2027.01.185` · §10
 
 ## minerales-dominios
 
@@ -1313,7 +1329,9 @@ autorización **no caduca por fecha sino por volumen** de celdas ocupadas.
 ## electricidad-interconexiones
 
 **De dónde** · **DOUE**, Reglamento Delegado (UE) 2026/764, lista de la Unión ·
-**MITECO**, Plan de desarrollo de la red de transporte 2021-2026 · **IGN**,
+**MITECO**, planificación de la red de transporte de energía eléctrica
+Horizonte 2030, con el acuerdo del Consejo de Ministros que la aprueba
+(BOE-A-2026-24895, de 26/11/2026), y el plan anterior, el de 2021-2026 · **IGN**,
 Nomenclátor para el extremo español · **CINEA**, plataforma PCI-PMI: la ficha de
 cada enlace de la lista de la Unión, con su promotor y su estado de ejecución ·
 **BOE**, Convenio entre el Reino de España y el Principado de Andorra para la
@@ -1327,17 +1345,29 @@ promotores. Esa ficha es la que dijo que el enlace con Portugal está en servici
 desde el 2 de julio de 2026 y el del golfo de Vizcaya en construcción, cuando la
 planificación, la única fuente de estado que había, los daba a los dos por
 proyectados. Un enlace transfronterizo lo promueven las dos redes, y el promotor
-las nombra a las dos.
-**Huecos** · Tres. Primero: **el estado es el que declaran fichas y planes, no un
+las nombra a las dos. **El documento de la planificación ocupa 560 páginas y 275
+MB**, y se archiva un extracto: las páginas de la lista de actuaciones, de la
+inversión y de las fichas de cada enlace. Su inversión no es siempre la misma
+magnitud. En Navarra, Aragón y Marruecos es la del proyecto completo en los dos
+países; en Vizcaya y Portugal, la parte que soporta el sistema español desde 2025;
+y en Andorra, lo que queda fuera de la inversión que asume FEDA. Por eso las
+cifras no se suman. La lista de actuaciones del plan intercambia los nombres
+de los enlaces por Navarra y por Aragón, y el atlas sigue la ficha de cada uno.
+**El enlace por Aragón se sitúa en la capital autonómica**, porque el plan llama
+«Aragón Región» a su subestación y no dice dónde estará.
+**Huecos** · Cinco. Primero: **el estado es el que declaran fichas y planes, no un
 parte de obra**. Segundo, y más grande: **las interconexiones que ya estaban en
 servicio con Francia, Portugal, Marruecos y Andorra antes del plan no están en
 esta capa**; quien las inventaría es Red Eléctrica, fuente corporativa. Tercero:
 **Andorra y Marruecos no tienen promotor publicado**, porque no están en la lista
 de la Unión y el plan no lo nombra; lo dirá su autorización administrativa en el
 BOE. El convenio con Andorra nombra a Red Eléctrica de España y a FEDA como las
-transportistas de cada país, pero no dice quién promueve la actuación.
-**Archivado** · 5 ficheros · **El resto** · CHANGELOG `datos-v2026.08.9`,
-`.148` y `.178` · §10
+transportistas de cada país, pero no dice quién promueve la actuación. Cuarto:
+**la ficha europea del enlace por Aragón**, con su promotor y su estado, no se pudo
+leer el 1 de enero de 2027, porque la plataforma estaba cerrada por mantenimiento.
+Quinto: **dónde estará su subestación**.
+**Archivado** · 8 ficheros · **El resto** · CHANGELOG `datos-v2026.08.9`,
+`.148`, `.178` y `datos-v2027.01.185` · §10
 
 ## red-electrica
 
@@ -1690,6 +1720,18 @@ publicaciones discrepan. Ese día el visor daba ya para el parte del 10 de
 noviembre las dos cifras del Segura que la base corrigió esa semana, Cenajo
 235 y La Pedrera 87, que su captura del 10 no tenía; la nueva está en
 `fuentes/miteco/2026/2026-11-23_miteco_visor-boletin-hidrologico-embalses-total-parte-2026-45.json`.
+El 1 de enero de 2027 se pidieron al visor los partes n.º 46 a 52 y el n.º 40.
+Los n.º 46, 48, 50, 51 y 52 coincidían con la base en sus 375 cifras, y el n.º 40,
+del 6 de octubre, seguía separado por los mismos 3 hm³. En el n.º 47, del 24 de
+noviembre, el visor conservaba la primera versión de dos embalses del Segura que
+la base ya había corregido: Argos en 6 hm³ y Camarillas en 11, frente a 7 y 12.
+El n.º 49, del 8 de diciembre, lo daba repetido, con 750 filas para 375 embalses
+y dos cifras distintas para dos de ellos: 6 y 7 en Argos, 221 y 220 en Cenajo. La
+base publica la segunda en los dos casos. Las capturas de los n.º 47, 49 y 52
+están en
+`fuentes/miteco/2026/2027-01-01_miteco_visor-boletin-hidrologico-embalses-total-parte-2026-47.json`,
+`fuentes/miteco/2026/2027-01-01_miteco_visor-boletin-hidrologico-embalses-total-parte-2026-49.json` y
+`fuentes/miteco/2026/2027-01-01_miteco_visor-boletin-hidrologico-embalses-total-parte-2026-52.json`.
 El visor deshace y rehace sin anunciarlo. Por eso en cada refresco se pide al
 visor el parte nuevo, los dos anteriores y cada parte en el que las dos
 publicaciones quedaron separadas la última vez, se coteja todo con la base
@@ -1909,7 +1951,9 @@ del Plan de Interés General «Expansión Región AWS en Aragón» (BOA n.º 150
 **JCCM (Castilla-La Mancha)**, Proyecto de Singular Interés «Meta Data Center
 Campus»: acuerdo de aprobación definitiva del Consejo de Gobierno (DOCM n.º 205,
 de 22/10/2024) y declaración de impacto ambiental (DOCM n.º 59, de 22/03/2024),
-descargados del expediente oficial en `urbanismo.castillalamancha.es` ·
+descargados del expediente oficial en `urbanismo.castillalamancha.es`, y el
+anuncio de información pública ambiental del centro de Solaria en Puertollano
+(DOCM n.º 229, de 30/11/2026) ·
 **Gobierno de Aragón (BOA)**, PIGA «ACS DC La Puebla»: Orden PEJ/865/2025 con el
 acuerdo de declaración de interés (BOA n.º 140) y anuncio de información
 pública del plan aprobado inicialmente (BOA n.º 237) · **BOE**, anuncio de
@@ -1939,7 +1983,29 @@ y CartoCiudad.
 **Qué hay que saber** · **Entra el centro que un acto administrativo nombra, y
 nada más.** España **no tiene registro público de centros de datos**: la base
 europea se publica agregada por Estado, MITECO no lleva censo y las cifras de
-mercado son de la patronal. De ahí que sean 8 y no 60.
+mercado son de la patronal. La lista la hacen los actos, no un censo.
+**Puertollano, y un documento que no es de la administración** *(2027-01-01,
+release `.185`)* · El anuncio del Diario Oficial de Castilla-La Mancha nombra el
+centro de Solaria y da su potencia, 40 MW con 30 de carga informática, pero solo
+dice el municipio. El resto está en la documentación que la Junta expone en NEVIA,
+su portal de evaluación ambiental, con el expediente S478/2026/DG/00170. Esa
+documentación la firma el promotor, así que en la ficha es fuente corporativa y
+lo que sostiene va como parcial: la parcela, la superficie, la conexión y los
+consumos. En el archivo está solo el extracto literal de los pasajes citados, con
+la huella de cada paquete descargado, porque los documentos enteros no son actos
+de la administración y sus derechos son de la empresa. El punto es el portal de
+CartoCiudad, que lleva la misma referencia catastral que cita el promotor. La
+parcela se consultó también en el servicio del Catastro, y no se archiva porque
+su licencia no permite difundir los datos originales.
+**La consolidación de Amazon, aprobada inicialmente** *(2027-01-01, release
+`.185`)* · La Orden VFL/1731/2026 aprueba de forma inicial el plan de los tres
+campus de San Mateo de Gállego, La Puebla de Híjar y Huesca. Aclara además una
+diferencia que las fichas declaraban desde su alta: las 459 hectáreas que daba el
+acuerdo de marzo son las de los campus, y los tres ámbitos completos del plan
+suman unas 674. La superficie de cada registro sigue siendo la del ámbito que
+delimitó el acuerdo, y la de la orden va en una clave. El consumo eléctrico que
+recoge, 15.533,22 GWh al año, es una previsión del promotor para los tres juntos
+y no se reparte.
 **Los cinco de AWS, con su autorización ambiental** *(2026-09-18, release
 `.168`)* · El Instituto Aragonés de Gestión Ambiental otorgó entre abril y julio
 de 2026 la **autorización ambiental integrada de los cinco centros** del plan de

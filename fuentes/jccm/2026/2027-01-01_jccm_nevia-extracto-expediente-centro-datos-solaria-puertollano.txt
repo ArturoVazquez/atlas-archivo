@@ -1,0 +1,76 @@
+Extracto literal de la documentación del expediente S478/2026/DG/00170 (AAI-CR-120)
+«Proyecto de centro de datos en Puertollano 40 MW (30 MW IT)», de Solaria Energía y Medioambiente, SA
+
+Publicada por la Junta de Comunidades de Castilla-La Mancha en NEVIA, su portal de
+evaluación ambiental, para la información pública anunciada en el DOCM n.º 229, de 30 de
+noviembre de 2026. Consultada el 1 de enero de 2027.
+Dirección: https://nevia.castillalamancha.es/forms/nevif101.php, por número de expediente.
+
+Los documentos son del promotor, no de la administración que los expone. Aquí se guardan
+solo los pasajes que cita el atlas, copiados sin cambios del texto de los PDF; los
+documentos enteros se consultan en el portal. Huella SHA-256 de cada paquete descargado:
+  04_Resumen no tecnico de AAI.zip                    85de9148dba8449d7369a5eb19fad9251eb6a46dd3e3eae11d3738ad09a5bc79
+  Estudio de Evaluación de Impacto Ambiental.zip      43bb587bc3e3b6c0d72be97fbd17316e58fba024a460b8478b6607fdfda6efeb
+
+== Resumen no técnico (junio de 2026), página 4 del PDF · Datos generales
+
+El presente documento conforma la documentación e información necesaria para la
+tramitación de la Autorización Ambiental Integrada para la Infraestructura de Centro de
+Datos de 30 MW IT y 40 MW eléctricos ubicada en el municipio de Puertollano (Ciudad Real):
+· Localización: Polígono La Nava 2, parcela 7.1, en la calle Alemania 6.
+· Tipo de suelo: suelo urbano de tipo industrial
+· Uso principal: industrial
+· Área catastral total: 41.456m2
+· Área topográfica total: 41.291 m2
+El conjunto de parcelas colindantes se ubica al suroeste del núcleo urbano de Puertollano.
+Limita al norte con el bulevar del polígono industrial, al oeste con la avenida de Roma, al sur
+con viario del polígono industrial y al este, con la parcela que aloja la empresa MEISA.
+
+== Resumen no técnico (junio de 2026), página 8 del PDF · Parcela catastral
+
+La parcela afectada por esta actuación tiene la siguiente referencia catastral:
+Tabla 2. Referencia catastral del ámbito del proyecto.
+Referencia Catastral  Superficie  Superficie construida anterior m2
+0017501VH0801N0001IT     parcela m2                    17.217
+41.456
+Figura 1. Ficha catastral de la parcela en la que se establece el proyecto. Fuente: Dirección General del
+Catastro.
+La superficie catastral total suma 41.456 m2, mientras que la superficie topográfica es de
+41.291 m2.
+
+== Resumen no técnico (junio de 2026), página 17 del PDF · Consumo de agua
+
+El consumo anual de agua estimado para el centro de datos incluido el área de oficinas es el
+siguiente:
+· Oficinas – 797 m3/año
+· Centro de datos – 489,31 m3/año
+Total – 1.286,31 m3 /año
+
+== Resumen no técnico (junio de 2026), página 19 del PDF · Consumo de energía
+
+Tabla 5. Consumo de energía.
+MW IT  PUE medio anual               MW TOTAL  MWh/año
+15                                            328.500
+Sala IT 1         1,25                          37,5
+Sala IT 2    15
+
+== Estudio de impacto ambiental, página 12 del PDF · Antecedentes
+
+PRMERO.- Que, la sociedad SOLARIA ENERGÍA Y MEDIOAMBIENTE SA obtuvo con fecha 29
+de octubre de 2024 la autorización de demanda eléctrica con una capacidad de acceso de
+40 MW para el centro de datos en la subestación de Costanilla de UFD GRUPO NATURGY.
+PRIMERO. - Que, la sociedad SOLARIA ENERGÍA Y MEDIOAMBIENTE SA está promoviendo
+el acondicionamiento de las edificaciones existentes de su antigua fábrica de producción de
+células fotovoltaicas para el establecimiento de una infraestructura de telecomunicaciones
+dedicada a centro de proceso de datos de 30 MW IT y de 40 MW eléctricos, ubicado en la
+parcela 7.1 de referencia catastral 0017501VH0801N0001IT en el polígono industrial La
+Nava 2 del municipio de Puertollano (Ciudad Real).
+
+== Estudio de impacto ambiental, página 12 del PDF · Objeto
+
+El presente documento se redacta y presenta como Estudio de Impacto Ambiental de los
+siguientes proyectos:
+PROYECTO BÁSICO PARA LA OBTENCIÓN DE LA AUTORIZACIÓN AMBIENTAL
+INTEGRADA DEL CENTRO DE DATOS PUERTOLLANO 40 MW (30 MW IT).
+PROYECTO EJECUTIVO SUBESTACIÓN PUERTOLLANO FÁBRICA SOLARIA 45/20
+KV

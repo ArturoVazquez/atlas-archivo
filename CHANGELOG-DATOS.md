@@ -37,6 +37,198 @@ que no sabe está afirmando que lo sabe todo.
 
 ---
 
+## datos-v2027.01.185 — El parte del 29 de diciembre, las interconexiones del plan eléctrico de 2030, dos proyectos minerales europeos nuevos y un centro de datos en Puertollano
+
+Esta edición lleva `agua-embalsada` al parte del 29 de diciembre de 2026, con su
+energía y con los cinco partes intermedios. Entra un registro nuevo en
+`centros-datos`: el centro que Solaria proyecta en Puertollano. Cambian otras
+cuatro fichas de esa capa: los tres campus de la consolidación de Amazon en
+Aragón, cuyo plan tiene ya aprobación inicial, y el de ACS en La Puebla de
+Alfindén, que mueve su primera fase dentro de la parcela.
+
+Dos capas pasan revisión completa. `electricidad-interconexiones` sigue ahora la
+planificación eléctrica con horizonte 2030, aprobada en noviembre, y gana el enlace
+con Francia por Aragón. `minerales-proyectos` gana los dos proyectos españoles de la
+segunda lista europea de proyectos estratégicos. Y se juzgan los treinta y tres
+hallazgos que los vigías señalaron entre el 24 de noviembre y el 31 de diciembre.
+
+### Cambiado
+
+- `agua-embalsada` avanza al parte del 29 de diciembre de 2026. Los 375 embalses
+  que informan por separado suman 32.494 hm³ de una capacidad de 56.049, el
+  58,0 %. El 17 de noviembre sumaban 31.950: la reserva sube 544 hm³ en seis
+  semanas. En medio subió a 32.821 el 24 de noviembre y bajó a 31.814 el 15 de
+  diciembre. La cifra no es la reserva nacional, porque el Boletín no cuenta todo
+  lo embalsado de España, y por eso se publica con su denominador.
+- La energía llega en la misma edición que el agua. El resumen semanal n.º 52 da
+  9.927 GWh almacenados de 23.013, el 43,1 %, y 636,4 GWh producidos en la semana
+  del 21 al 27 de diciembre. En lo que va de año son 36.723 GWh, contra 39.099
+  del año anterior.
+- Veintisiete registros conservan su fecha. Son los que el Boletín dejó de
+  publicar por separado, y solo se les mueve la fecha de verificación.
+- `centros-datos:aws-consolidacion-san-mateo-de-gallego`,
+  `centros-datos:aws-consolidacion-la-puebla-de-hijar` y
+  `centros-datos:aws-consolidacion-huesca` · instrumento, claves y fuentes. La
+  Orden VFL/1731/2026, publicada el 3 de diciembre, aprueba inicialmente el Plan
+  de Interés General de los tres campus y lo somete a información pública. Cada
+  ficha gana el ámbito, los edificios y la inversión de su campus. La orden
+  explica por qué las delimitaciones del acuerdo de marzo sumaban más que su
+  total: los campus ocupan 459 hectáreas y los ámbitos completos del plan, unas
+  674. El consumo previsto para los tres juntos, 15.533,22 GWh de electricidad al
+  año, entra como previsión del promotor. La fase sigue en tramitación.
+- `centros-datos:acs-dc-la-puebla` · claves y fuentes. La Orden VFL/1800/2026,
+  publicada el 22 de diciembre, incorpora al plan proyectos nuevos de
+  urbanización y de edificación. La primera fase pasa de la zona sureste de la
+  parcela a la oeste, y el excedente de tierras previsto baja de unos 953.152 m³
+  a unos 60.000. El plan sigue en aprobación inicial.
+- `electricidad-interconexiones`, los cinco registros que había · instrumento,
+  código de actuación, claves y fuentes. El Consejo de Ministros aprobó el 20 de
+  noviembre de 2026 la planificación de la red de transporte con horizonte 2030, y
+  el BOE lo publicó el 26. Cada ficha cita el plan nuevo y conserva el anterior como
+  fuente de lo que solo dice él. Entran las fechas y la inversión de cada enlace: el
+  de Vizcaya, en 2028; el de Andorra, en 2029; el de Marruecos, en 2030; y el de
+  Navarra, después de 2030. El de Portugal figura ya puesto en servicio. Las
+  inversiones no se suman entre sí, porque el plan no mide lo mismo en todas.
+- `electricidad-interconexiones:interconexion-marruecos` · qué comprende. El plan
+  anterior preveía cuatro reactancias de 50 MVAr en Puerto de la Cruz. El nuevo
+  prevé dos de 150, en tres etapas.
+- `minerales-proyectos:el-moto` · fase, claves y fuentes. Entran cuatro actos y
+  registros que la ficha no tenía: la concesión minera, la línea de 45 kV en
+  información pública, el cruce de dos vías pecuarias y la reubicación de las
+  instalaciones. La fase pasa de tramitación a desarrollo, porque la promotora dice
+  que la obra subterránea comenzó en 2026. Sigue sin verificar.
+- `minerales-proyectos:mina-doade` · fase, claves y fuentes. El proyecto de
+  explotación, con su estudio de impacto, salió a información pública en el Diario
+  Oficial de Galicia el 18 de julio de 2025. Con ese acto la fase de tramitación pasa
+  a confirmada.
+- `minerales-proyectos:escuzar` · claves y fuentes. Solvay Minerales se llama
+  Kandelium Minerales desde abril de 2021, y tiene en trámite una concesión de aguas
+  subterráneas en Escúzar.
+- Los otros ocho registros de `minerales-proyectos` no cambian. Se buscaron actos
+  suyos en el BOE y en los boletines de Extremadura, Castilla-La Mancha y Madrid
+  entre el 9 de agosto y el 31 de diciembre de 2026, y no apareció ninguno.
+- Entidades: `solvay-minerales` toma el nombre actual de la sociedad, Kandelium
+  Minerales, y gana su NIF; conserva el identificador. El NIF y el LEI de
+  `abenojar-tungsten` pasan de parciales a confirmados, porque la Decisión europea
+  da la misma forma societaria y la misma dirección que su registro. Entra
+  `cobre-san-rafael`.
+- `idioma:bolivia` · dirección de la fuente. La Gaceta Oficial de Bolivia retiró la
+  que se citaba y publica la Constitución en otra. El documento archivado no cambia.
+- Versiones de capa: `agua-embalsada` 1.8.6 → 1.8.7; `centros-datos` 1.10.3 →
+  1.11.0, `electricidad-interconexiones` 1.1.1 → 1.2.0 y `minerales-proyectos` 1.1.0
+  → 1.2.0, por los registros nuevos; `idioma` 1.0.0 → 1.0.1.
+
+### Añadido
+
+- `centros-datos:solaria-puertollano` — el centro de datos de 40 MW, 30 de ellos
+  de carga informática, que Solaria Energía y Medioambiente proyecta en las naves
+  de su antigua fábrica de células solares. Lo registra la información pública de
+  su autorización ambiental integrada y de su estudio de impacto, anunciada en el
+  Diario Oficial de Castilla-La Mancha el 30 de noviembre. El anuncio sitúa el
+  centro solo por su municipio; la dirección, la superficie, la conexión y los
+  consumos salen de la documentación del promotor publicada en el expediente, y
+  van como parciales. La capa pasa de 25 registros a 26.
+- `electricidad-interconexiones:interconexion-francia-aragon` — el enlace con Francia
+  por el Pirineo central, de dos monopolos de 1.000 MW hasta Marsillon. El plan lo
+  incorpora para después de 2030 y la lista de la Unión lo nombra con el código
+  1.7.2. Estaba ya en esa lista cuando nació la capa, así que su ausencia era una
+  falta del atlas. El plan no dice dónde estará su subestación, y el punto es el de
+  la capital autonómica. La capa pasa de cinco registros a seis.
+- `minerales-proyectos:cobre-san-rafael` — la explotación de cobre de la concesión San
+  Rafael, en Touro, O Pino, Arzúa y Vila de Cruces. La Decisión (UE) 2026/2349, de 9
+  de octubre, la reconoce como proyecto estratégico. La Xunta formuló su declaración
+  de impacto ambiental el 7 de diciembre.
+- `minerales-proyectos:eu-apt-tungsten-plant` — la refinería de wolframio que Abenójar
+  Tungsten estudia, reconocida en la misma Decisión. La Comisión la sitúa en la
+  provincia de Ciudad Real. Puertollano lo nombra solo la promotora, que no ha
+  decidido la inversión, y por eso el emplazamiento va sin verificar. La capa pasa de
+  once registros a trece.
+- 2.250 puntos de serie, seis por embalse que informa: 727.590 en total. La
+  película de energía del conjunto gana seis puntos y llega a 96 partes.
+- Archivados en `fuentes/miteco/2026/`: la base del 29 de diciembre, que reemplaza
+  a la del 17 de noviembre; los resúmenes semanales y los desgloses por embalses
+  n.º 47 a 52; y tres capturas del visor del 1 de enero de 2027, con los partes
+  n.º 47, 49 y 52.
+- Archivadas en `fuentes/boa/2026/` las dos órdenes de Aragón; en
+  `fuentes/docm/2026/`, el anuncio de Puertollano; en `fuentes/jccm/2026/`, el
+  extracto literal de su expediente; y en `fuentes/ign/2027/`, la consulta a
+  CartoCiudad que lo sitúa.
+- Archivados para las dos capas revisadas: el acuerdo y un extracto de la
+  planificación eléctrica; la segunda Decisión europea y la ficha de la refinería;
+  tres anuncios del Diario Oficial de Castilla-La Mancha y tres del de Galicia, que
+  estrena estante en `fuentes/dog/`; el anuncio de aguas de Escúzar; el cambio de
+  nombre de Solvay Minerales; las filas del Catastro Minero de dos concesiones; tres
+  topónimos del IGN; y dos consultas a la Base de Datos Nacional de Subvenciones.
+
+### Sin cambio
+
+- Ninguna cifra que la edición anterior publicara cambia con la base nueva. Las
+  402 series se cotejaron punto a punto.
+- La base sí corrige nueve cifras de los partes intermedios respecto de su primera
+  versión, todas en el Segura: Argos y Camarillas el 24 de noviembre; Anchuricas,
+  Argos y Cenajo el 1 de diciembre; Argos y Cenajo el 8; Alfonso XIII y La Cierva
+  el 22. Las series nacen con la cifra corregida. Los 96 desgloses archivados dan
+  ahora 40 partes corregidos y 207 cifras.
+- El visor del Boletín coincide con la base en el parte del 29 de diciembre. En el
+  del 24 de noviembre conserva dos cifras sin corregir, y el del 8 de diciembre lo
+  da repetido, con dos valores para dos embalses.
+- La producción de la semana que el Boletín atribuye a Red Eléctrica, 636,4 GWh,
+  la reproduce el balance eléctrico que Red Eléctrica servía el 1 de enero de
+  2027: hidráulica más turbinación de bombeo suman 636,43 GWh.
+
+### La guardia
+
+- Treinta y tres hallazgos de los vigías entre el 24 de noviembre y el 31 de
+  diciembre, todos juzgados el 1 de enero de 2027:
+  - tres entran como dato: el centro de Solaria en Puertollano, el plan de los
+    tres campus de Amazon y los proyectos nuevos de ACS, de arriba;
+  - cuatro se suman a un expediente que ya se sigue: la red de 15 kV que alimenta
+    la subestación de Puerto Venecia del plan de Microsoft en Aragón; las actas
+    previas a la ocupación para el suministro eléctrico del campus de Meta en
+    Talavera de la Reina, el 13 y el 14 de enero; la evaluación ambiental de la
+    línea que conectará el campus de Tillion Aragón con Peñaflor; y el contrato de
+    explotación y mejora energética de la desaladora de Carboneras, de 33,4
+    millones de euros;
+  - veintiséis quedan fuera. Entre ellos, la sentencia del Tribunal Supremo de 2
+    de diciembre, que anula dos puntos del cálculo económico del Séptimo Plan
+    General de Residuos Radiactivos y deja en vigor los almacenes que citan las
+    fichas; dos tramos de fibra de Telefónica que unen centros de datos de Aragón
+    sin nombrarlos; cuatro obras o servicios de desaladoras que no cambian ninguna
+    ficha; dos plantas desaladoras privadas de Canarias; dos contratos del
+    desmantelamiento de Garoña; dos actos de la planta solar FV Cofrentes I y
+    otras tres coincidencias de nombre con centrales nucleares; y un cambio de
+    socio único en una filial de Telefónica de España.
+
+### Huecos
+
+- Ningún acto publica la potencia informática de los tres campus nuevos de Amazon,
+  ni reparte entre ellos el consumo previsto.
+- El centro de Puertollano no tiene todavía autorización ambiental. Su
+  documentación no dice qué empresa lo usará ni cuándo entraría en servicio.
+- Los resúmenes n.º 48 y 49 del Boletín repiten la producción hidroeléctrica del
+  n.º 47, la de la semana del 16 al 22 de noviembre, y el n.º 51 da 988,9 GWh para
+  una semana en la que su propio acumulado sube 463. El balance de Red Eléctrica
+  da 464,11 para esos días. El atlas publica la producción del último parte, así
+  que ninguna de esas cifras entra en la ficha.
+- Red Eléctrica no publica desde el 26 de noviembre las capacidades de acceso por
+  nudo. La planificación nueva dejó sin vigor las calculadas sobre la anterior, y la
+  norma le da dos meses para recalcularlas: reanuda el 27 de enero de 2027. El último
+  listado de solicitudes de demanda sigue siendo el de noviembre.
+- El promotor y el estado de ejecución del enlace por Aragón. La plataforma de la
+  Comisión que los publica estaba cerrada por mantenimiento el 1 de enero de 2027.
+- El sentido y las condiciones de la declaración de impacto ambiental de Touro. El
+  anuncio la hace pública sin decir si es favorable, y el buscador de la Xunta no
+  respondía ese día.
+- La ficha de la Comisión da dos años para el comienzo de la producción de la
+  refinería de wolframio, 2029 y 2030. Se publican los dos.
+- Ni el Diario Oficial de la Unión Europea ni el Diario Oficial de Galicia tienen
+  vigilancia automática. La segunda lista europea llevaba diez semanas publicada
+  cuando se encontró, y la información pública de Doade, más de un año. El Boletín
+  Oficial de la Junta de Andalucía tampoco la tiene, y no se ha revisado para los
+  cuatro registros andaluces de `minerales-proyectos`.
+
+---
+
 ## datos-v2026.11.184 — El parte del 17 de noviembre, la edición de noviembre de los CSUR y treinta y cuatro hallazgos juzgados
 
 Esta edición lleva `agua-embalsada` al parte del 17 de noviembre de 2026, con
